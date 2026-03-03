@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header_content">
+        <div class="header_menu">
+          <div class="header_logo">
+            <img src="./img/codelearn-logo.png" alt="logo codelearn" />
+          </div>
+          <ul class="menu">
+            <li class="menu_items"><a href="#">Học tập</a></li>
+            <li class="menu_items"><a href="#">Luyện tập</a></li>
+            <li class="menu_items"><a href="#">Thi đấu</a></li>
+            <li class="menu_items"><a href="#">Thử thách</a></li>
+            <li class="menu_items"><a href="#">Sự kiện</a></li>
+            <li class="menu_items"><a href="#">Xếp hạng</a></li>
+            <li class="menu_items"><a href="#">Người đóng góp</a></li>
+            <li class="menu_items"><a href="#">Chia sẻ</a></li>
+            <li class="menu_items"><a href="#">Phòng trình bày</a></li>
+          </ul>
+        </div>
+        <div class="auth">
+          <div class="auth_icon auth_icon_question">
+            <svg
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+              width="14"
+              height="14"
+            >
+              <path
+                d="M12 21.75a9.75 9.75 0 1 0 0-19.5 9.75 9.75 0 0 0 0 19.5Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+              ></path>
+              <path
+                d="M9.75 9a2.25 2.25 0 1 1 4.5 0c0 2.25-3.375 2.025-3.375 5.0625M12 17.25h.007v.008H12v-.008Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+              ></path>
+            </svg>
+          </div>
+          <div class="auth_icon auth_icon_mail">
+            <svg
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+              width="14"
+              height="14"
+            >
+              <path
+                d="m17.25 23.25-5.114-5.335a3.023 3.023 0 0 1-.566-3.492h0a3.025 3.025 0 0 1 4.845-.786l.835.835.835-.835a3.026 3.026 0 0 1 4.846.786h0a3.025 3.025 0 0 1-.567 3.492Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+              ></path>
+              <path
+                d="M8.25 15.75h-6a1.5 1.5 0 0 1-1.5-1.5v-12a1.5 1.5 0 0 1 1.5-1.5h18a1.5 1.5 0 0 1 1.5 1.5v7.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+              ></path>
+              <path
+                d="m21.411 1.3-8.144 6.264a3.308 3.308 0 0 1-4.034 0L1.089 1.3"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+              ></path>
+            </svg>
+          </div>
+          <div class="auth_icon auth_icon_language">
+            <img src="./img/cl_vi.png" alt="ngôn ngữ Việt Nam" />
+          </div>
+          <div class="auth_button">
+            <button class="btn_login">Đăng nhập</button>
+            <button class="btn_register">Đăng ký</button>
+          </div>
+          <label for="check-drawer" class="auth_toggle">
+            <i class="fa-solid fa-bars"></i>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <header class="mobile_header">
+      <input
+        type="checkbox"
+        id="check-drawer"
+        class="mobile_header_checkbox"
+        hidden
+      />
+
+      <label for="check-drawer" class="mobile_header_overlay"></label>
+      <div class="mobile-header_drawer" hidden>
+        <ul class="mobile_menu">
+          <li class="mobile_menu_items"><a href="#">Học tập</a></li>
+          <li class="mobile_menu_items"><a href="#">Luyện tập</a></li>
+          <li class="mobile_menu_items"><a href="#">Thi đấu</a></li>
+          <li class="mobile_menu_items"><a href="#">Thử thách</a></li>
+          <li class="mobile_menu_items"><a href="#">Sự kiện</a></li>
+          <li class="mobile_menu_items"><a href="#">Xếp hạng</a></li>
+          <li class="mobile_menu_items"><a href="#">Người đóng góp</a></li>
+          <li class="mobile_menu_items"><a href="#">Chia sẻ</a></li>
+          <li class="mobile_menu_items"><a href="#">Phòng trình bày</a></li>
+          <div class="mobile_header-contries">
+            <div class="mobile_header-language en">
+              <img src="./img/cl_en.png" alt="English" />
+              <span>English</span>
+            </div>
+            <div class="mobile_header-language vi">
+              <img src="./img/cl_vi.png" alt="Việt Nam" />
+              <span>Việt Nam</span>
+            </div>
+          </div>
+        </ul>
+      </div>
+    </header>
+
+    <!-- phần giới thiệu và đăng nhập -->
+    <div class="about">
+      <div class="about_container">
+        <!-- phần giới thiệu bên trái-->
+        <div class="about_left">
+          <h1 class="about_title">
+            Nền tảng học lập trình trực tuyến dành riêng
+            <span class="about_highlight">
+              cho học sinh
+              <img
+                src="./img/underline.png"
+                alt="underline"
+                class="about_underline"
+              />
+            </span>
+          </h1>
+          <ul class="about_list">
+            <li class="about_list_items">
+              <i class="about_list_icons fa-solid fa-plus"></i>
+              <span>Học lập trình từ 0</span>
+            </li>
+            <li class="about_list_items">
+              <i class="about_list_icons fa-solid fa-plus"></i>
+              <span>Khơi dậy đam mê công nghệ</span>
+            </li>
+            <li class="about_list_items">
+              <i class="about_list_icons fa-solid fa-plus"></i>
+              <span>Chinh phục thế giới số, khẳng định bản thân</span>
+            </li>
+            <li class="about_list_items">
+              <i class="about_list_icons fa-solid fa-plus"></i>
+              <span>Mở rộng cơ hội việc làm hấp dẫn trong tương lai</span>
+            </li>
+          </ul>
+
+          <div class="about_partners">
+            <p class="about_partners-title">Đối tác của chúng tôi</p>
+            <div class="about_partners-logos">
+              <img
+                src="./img/fpt.png"
+                alt="công ty FPT"
+                class="about_partners-logo"
+              />
+              <img
+                src="./img/poly.png"
+                alt="cao đẳng FPT"
+                class="about_partners-logo"
+              />
+              <img
+                src="./img/dhspkthungyen.png"
+                alt="University"
+                class="about_partners-logo"
+              />
+              <img
+                src="./img/funix.png"
+                alt="Funix"
+                class="about_partners-logo"
+              />
+            </div>
+          </div>
+        </div>
+        <!--Phần đăng nhập bên phải-->
+        <div class="about_right">
+          <div class="login">
+            <h3 class="login_title">
+              Học lập trình cùng với hàng triệu người với CodeLearn
+            </h3>
+            <form action="" class="login_form">
+              <input
+                type="text"
+                placeholder="Tên đăng nhập*"
+                class="login_form-input"
+              />
+              <input
+                type="password"
+                placeholder="Mật khẩu*"
+                class="login_form-input"
+              />
+              <span class="login_forgot">Quên mật khẩu?</span>
+              <button class="login_button">Đăng nhập</button>
+            </form>
+
+            <div class="login_social">
+              <div class="login_continue">
+                <span class="login_continue-text">Hoặc tiếp tục với</span>
+                <span class="login_line"></span>
+              </div>
+              <div class="login_social-list">
+                <button class="login_social-btn">
+                  <svg
+                    width="20"
+                    height="20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    color="#fff"
+                  >
+                    <path
+                      d="M7.764 16.378.625 15.344V9.617h7.14v6.76Z"
+                      fill="#26A6D1"
+                    ></path>
+                    <path
+                      d="M18.32 8.504H8.904l.004-6.928L18.32.214v8.29Z"
+                      fill="#3DB39E"
+                    ></path>
+                    <path
+                      d="M18.32 17.907 8.9 16.543l.011-6.925h9.409v8.29Z"
+                      fill="#F4B459"
+                    ></path>
+                    <path
+                      d="M7.764 8.504H.625V2.776l7.14-1.034v6.762Z"
+                      fill="#E2574C"
+                    ></path>
+                  </svg>
+                </button>
+
+                <button class="login_social-btn">
+                  <svg
+                    width="20"
+                    height="20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    color="#fff"
+                  >
+                    <g clip-path="url(#google-new_svg__a)">
+                      <path
+                        d="m4.072 10.906-.616 2.3-2.251.047A8.808 8.808 0 0 1 .15 9.06c0-1.467.357-2.85.99-4.068l2.004.367.878 1.992a5.259 5.259 0 0 0-.284 1.71c0 .649.118 1.271.334 1.845Z"
+                        fill="#FBBB00"
+                      ></path>
+                      <path
+                        d="M17.692 7.408a8.857 8.857 0 0 1-.04 3.5 8.845 8.845 0 0 1-3.114 5.052l-2.525-.13-.357-2.23a5.273 5.273 0 0 0 2.268-2.692h-4.73v-3.5h8.498Z"
+                        fill="#518EF8"
+                      ></path>
+                      <path
+                        d="M14.536 15.96a8.81 8.81 0 0 1-5.538 1.948 8.846 8.846 0 0 1-7.793-4.655l2.867-2.347a5.26 5.26 0 0 0 7.583 2.694l2.881 2.36Z"
+                        fill="#28B446"
+                      ></path>
+                      <path
+                        d="M14.646 2.25 11.78 4.596a5.262 5.262 0 0 0-7.756 2.755L1.14 4.991A8.846 8.846 0 0 1 8.999.214a8.81 8.81 0 0 1 5.647 2.037Z"
+                        fill="#F14336"
+                      ></path>
+                    </g>
+                    <defs>
+                      <clipPath id="google-new_svg__a">
+                        <path
+                          fill="#fff"
+                          transform="translate(.15 .213)"
+                          d="M0 0h17.695v17.695H0z"
+                        ></path>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </button>
+
+                <button class="login_social-btn">
+                  <svg
+                    width="20"
+                    height="20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    color="#fff"
+                  >
+                    <g clip-path="url(#github-new_svg__a)">
+                      <path
+                        d="M9.525.582C4.637.582.678 4.474.678 9.276c0 3.841 2.534 7.1 6.05 8.248.441.082.604-.187.604-.418 0-.206-.008-.753-.011-1.478-2.461.524-2.98-1.166-2.98-1.166-.403-1.004-.985-1.272-.985-1.272-.801-.54.062-.528.062-.528.889.06 1.355.896 1.355.896.79 1.329 2.071.945 2.577.723.08-.563.308-.945.56-1.163-1.964-.217-4.03-.965-4.03-4.296 0-.949.343-1.724.911-2.333-.1-.22-.398-1.103.077-2.3 0 0 .741-.234 2.433.89a8.638 8.638 0 0 1 2.212-.293c.752.005 1.504.1 2.212.294 1.681-1.125 2.422-.892 2.422-.892.476 1.198.177 2.082.088 2.301.565.609.907 1.384.907 2.333 0 3.34-2.068 4.075-4.036 4.289.31.26.597.794.597 1.609 0 1.163-.011 2.098-.011 2.38 0 .228.155.5.608.413 3.54-1.141 6.072-4.401 6.072-8.237 0-4.802-3.961-8.694-8.847-8.694Z"
+                        fill="#000"
+                      ></path>
+                    </g>
+                    <defs>
+                      <clipPath id="github-new_svg__a">
+                        <path
+                          fill="#fff"
+                          transform="translate(.676 .213)"
+                          d="M0 0h17.695v17.695H0z"
+                        ></path>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </button>
+              </div>
+              <p class="login_signup-text">
+                Nếu bạn chưa có tài khoản, vui lòng <a href="#">Đăng kí</a>
+              </p>
+              <div class="login_terms">
+                <span class="login_temrs-line"></span>
+                <p class="login_terms-contact">
+                  Trang này được bảo vệ bởi reCAPTCHA và áp dụng
+                  <a href="#">Điều khoản dịch vụ</a>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="login_background"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
