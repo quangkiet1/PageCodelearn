@@ -257,7 +257,7 @@ a {
   margin-top: 64px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 15px;
 }
 
 .about_list_items {
@@ -443,7 +443,48 @@ a {
   color: #637381;
   text-decoration: underline;
 }
+
 @media screen and (max-width: 1180px) {
+  .about_container {
+    flex-direction: column; /* Chuyển về dạng cột */
+    align-items: center;
+    padding: 20px;
+    gap: 40px;
+  }
+
+  .about_left {
+    width: 100%;
+    text-align: start; /* Căn giữa văn bản cho cân đối */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about_title {
+    max-width: 100%;
+    font-size: 36px; /* Giảm kích thước chữ tiêu đề */
+    line-height: 45px;
+  }
+
+  .about_list {
+    margin-top: 30px;
+    align-items: start;
+  }
+
+  .about_partners-logos {
+    justify-content: center; /* Căn giữa logo đối tác */
+  }
+
+  .about_right {
+    margin-left: 0;
+    max-width: 400px; /* Nới rộng form đăng nhập một chút */
+    position: static; /* Bỏ absolute để không bị đè lên phần khác */
+  }
+
+  .login {
+    position: static; /* Đưa về luồng bình thường */
+    padding: 30px;
+  }
 }
 
 @media screen and (max-width: 609px) {
